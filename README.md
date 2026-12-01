@@ -18,6 +18,6 @@ I design and automate **secure-by-design infrastructure**: network segmentation,
 - [Building a hardened Debian image with custom partitioning](https://alphajerboa.github.io/security/automation/cloud/2025/12/01/custom-outscale-omi-for-hardening.html)
 - [SSO for legacy applications](https://alphajerboa.github.io/security/2026/04/22/sso-for-legacy-app.html)
 
-**Principles** — least privilege by default · if it is not in Git it does not exist · if it is not tested it does not work.
+**Principles** — Security and automation by default
 
 <sub>Articles under CC BY 4.0. Examples use documentation domains and addresses only.</sub>
